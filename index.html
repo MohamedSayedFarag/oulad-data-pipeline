@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learning analytics · Mohamed Sayed Farag</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5fa;color:#192747;font:15px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div,footer{width:min(1170px,92%);margin:auto}header{background:#122347;color:white;border-top:4px solid #48cbb0}
+.top,.filters,nav,.legend,.ringbox,.row,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top,footer{justify-content:space-between}.top{padding:36px 0 27px}
+h1,h2,p{margin:0}h1{font-size:clamp(27px,4vw,40px);letter-spacing:-1.3px;font-weight:650}
+small{font-size:12px;letter-spacing:1.6px;font-weight:bold;color:#74e1c9}
+button,select{cursor:pointer;font:inherit;color:inherit;border:0;background:none}
+select,.filters button{border:1px solid #596887;border-radius:7px;padding:8px 12px;background:#21355b;color:white;display:block;margin-top:5px;min-height:39px}
+label{font-size:13px;color:#c8d6ef}.filters{align-items:end}.filters button{font-size:13px}
+nav{gap:4px}nav button{padding:12px 15px;color:#c9d6ed;border-bottom:4px solid transparent;font-weight:600;font-size:14px}
+nav button[aria-pressed=true],nav button:hover{color:white;background:#203659;border-color:#56d9ba}
+section,article{background:white;border:1px solid #dfe5ef;border-radius:14px;padding:23px}
+#cards,#panels{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:24px auto 16px}
+#panels{grid-template-columns:1fr 1fr;margin-top:0}
+section:first-child{background:#1b3970;color:white}section:first-child p{color:#d1dff9}
+p,footer,summary{color:#576681;font-size:14px}
+strong{display:block;font-size:clamp(23px,3vw,34px);letter-spacing:-1px;margin-top:4px}
+h2{font-size:18px;margin-bottom:20px;letter-spacing:-.3px}
+.ringbox{justify-content:space-evenly;min-height:197px}.ring,.center{display:grid;place-items:center;border-radius:50%}
+.ring{width:174px;height:174px}.center{width:124px;height:124px;background:white;align-content:center;font-size:22px;font-weight:650}
+.legend{justify-content:space-between;margin:12px 0;font-size:14px}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px}
+.row{gap:10px;flex-wrap:nowrap;margin:10px 0;font-size:13px}.row span{width:33%;overflow-wrap:anywhere}.row b{width:77px;text-align:right}
+.track{flex:1;background:#eff2f8;border-radius:4px}.track i{display:block;height:12px;border-radius:4px;background:#4273cd}
+.row:hover i{background:#159985}.row:hover{color:#0a7564}
+details{padding:16px 0}summary{cursor:pointer;font-weight:600}details p{max-width:850px;margin-top:10px}
+footer{padding:24px 0 36px;border-top:1px solid #d9e1ec}a{color:#275ba9}
+svg{width:100%;overflow:visible}svg text{font-size:13px;fill:#53657e}circle:hover{r:6}
+@media(max-width:850px){#cards{grid-template-columns:1fr 1fr}#panels{grid-template-columns:1fr}nav button{padding:9px 7px;font-size:13px}article,section{padding:16px}.filters{gap:8px}#cards{gap:9px}select{padding:6px}.top{padding:20px 0}}
+</style>
+<header><div><div class="top"><div><small>OULAD &nbsp; / &nbsp; 2013–2014</small><h1>Learning analytics</h1></div>
+<div class="filters"><label>Module<select id="module"></select></label><label>Presentation<select id="term"></select></label><button id="reset">Reset</button></div></div>
+<nav aria-label="Report pages"></nav></div></header>
+<main><div id="cards" aria-live="polite">Loading data…</div><div id="panels"></div>
+<details><summary>How these numbers are calculated</summary>
+<p>This web adaptation of my five-page Power BI report recalculates metrics from the Open University Learning Analytics Dataset. Each enrollment represents one student in one module presentation. A student can appear in more than one presentation. Pass rate includes distinctions and uses all enrollments. Completion excludes withdrawals.</p>
+<p>Active enrollments have at least one recorded click. Scores are unweighted means of available marks. Submission timing excludes banked work and assessments without a due date. Weeks and four-week intervals are relative to the start of a module. Missing registration dates are excluded from the timeline. Only available module and presentation combinations are shown.</p></details></main>
+<footer><span>Mohamed Sayed Farag · Power BI report adapted for the web</span><a href="https://github.com/MohamedSayedFarag/oulad-data-pipeline">Project &amp; source code</a><a href="https://doi.org/10.1038/sdata.2017.171">OULAD · Kuzilek, Hlosta &amp; Zdrahal</a></footer>
+<script src="dashboard.js"></script></html>

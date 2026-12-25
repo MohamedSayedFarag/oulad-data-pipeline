@@ -4,6 +4,12 @@
 
 Trace seven Open University datasets through staging, validation and reporting.
 
+## [Explore the live dashboard](https://mohamedsayedfarag.github.io/oulad-data-pipeline/)
+
+This browser adaptation of the five Power BI pages covers 32,593 enrollments across 22 module presentations. Select a module and presentation to compare outcomes, demographics, assessment scores, learning activity and retention. The web version recalculates metrics from the original CSV files independently of the Power BI model. Expand the methodology section for definitions.
+
+To regenerate the public aggregates, run **node aggregate.mjs path/to/OULAD** with Node.js 22 or later, then serve this folder over local HTTP. Only the grouped results in **summary.json** are loaded by the dashboard.
+
 ## From source files to reports
 
 **OULAD CSVs → staging tables → SSIS transformations → validated tables and rejected rows → Power BI**
