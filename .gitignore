@@ -1,0 +1,13 @@
+.env*
+*.local.sql
+*.csv
+*.parquet
+*.pbix
+.vs/
+*.user
+bin/
+obj/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
